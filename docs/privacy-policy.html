@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101225">
+    <meta name="description" content="Privacy Policy for My Knowledge Test.">
+    <title>Privacy Policy — My Knowledge Test</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --page: #0b0c16;
+        --panel: #151729;
+        --border: #30324b;
+        --text: #f5f4ff;
+        --muted: #b7b8ca;
+        --accent: #c5ff62;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        padding: 28px 16px 48px;
+        background: radial-gradient(ellipse at 85% 0%, #232046 0, transparent 38%), var(--page);
+        color: var(--text);
+        font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        width: min(100%, 760px);
+        margin: 0 auto;
+        padding: clamp(22px, 6vw, 48px);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        background: color-mix(in srgb, var(--panel) 94%, transparent);
+      }
+
+      nav { margin-bottom: 30px; }
+      nav a, a { color: var(--accent); text-underline-offset: 3px; }
+      nav a { font-size: 0.9rem; font-weight: 700; }
+      h1 { margin: 0; font-size: clamp(2rem, 8vw, 3rem); line-height: 1.1; letter-spacing: -0.04em; }
+      h2 { margin: 32px 0 8px; font-size: 1.25rem; line-height: 1.3; }
+      p, li { color: var(--muted); }
+      .effective { margin: 12px 0 26px; color: var(--accent); font-size: 0.9rem; font-weight: 700; }
+      ul { padding-left: 22px; }
+      li + li { margin-top: 8px; }
+      footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+
+      @media (max-width: 480px) {
+        body { padding: 12px 10px 28px; font-size: 15px; }
+        main { padding: 22px 18px; border-radius: 17px; }
+        h2 { margin-top: 26px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav aria-label="Site navigation"><a href="./index.html">← My Knowledge Test</a></nav>
+      <h1>Privacy Policy</h1>
+      <p class="effective">Effective date: December 12, 2026</p>
+      <p>
+        This policy explains how <strong>My Knowledge Test</strong> handles information when you play
+        the trivia game.
+      </p>
+
+      <h2>Game progress stored on your device</h2>
+      <p>
+        The app stores game progress, scores, hints, coins, settings, and daily streak information
+        locally on your device using AsyncStorage. This information is not sent to our own server.
+        You can clear all locally saved game data at any time using <strong>Settings → Reset Local
+        Data</strong>. AsyncStorage is local app storage and is not encrypted by the app; protect
+        your device with its available security features.
+      </p>
+
+      <h2>Trivia questions and internet access</h2>
+      <p>
+        When available, the app requests trivia questions over HTTPS from the Open Trivia Database
+        at <a href="https://opentdb.com/">opentdb.com</a>. The app does not transmit personal user
+        data with these requests; they do not include your name, email address, scores, hints,
+        streak, or other game progress. The service and network providers may process standard
+        connection information, such as your IP address and technical request data, to deliver the
+        response and operate their service. Questions are cached locally so they may be available
+        offline.
+      </p>
+
+      <h2>Text-to-speech</h2>
+      <p>
+        Optional spoken questions and answer reveals use the text-to-speech engine available on
+        your device. The app does not record your voice or use the microphone for this feature.
+        Device or operating-system speech providers may have their own processing practices; please
+        review the settings and policies for your device.
+      </p>
+
+      <h2>Purchases</h2>
+      <p>
+        Optional VIP subscriptions and consumable packs are securely processed through Google Play
+        Billing and RevenueCat on supported Android builds. The relevant store and RevenueCat may
+        process purchase records, receipts, product information, and subscription or entitlement
+        status to complete purchases and restore access. My Knowledge Test does not collect or store
+        your payment card details. Payment details are handled by the applicable store under its
+        own privacy policy. Purchases are not available in the web version.
+      </p>
+
+      <h2>Children’s privacy</h2>
+      <p>
+        My Knowledge Test is not directed to children under 13, and we do not knowingly collect
+        personal information from children under 13. If you believe a child has provided personal
+        information to us, please contact us so we can address your concern.
+      </p>
+
+      <h2>Your choices and contact</h2>
+      <p>
+        You can clear local progress in the app’s Settings. Subscription management and payment
+        records are handled by the applicable store. For questions about this policy, contact
+        <a href="mailto:realrick114@gmail.com">realrick114@gmail.com</a>.
+      </p>
+
+      <footer>
+        <a href="./terms.html">Terms of Service</a>
+        <span aria-hidden="true"> · </span>
+        <a href="./index.html">Home</a>
+      </footer>
+    </main>
+  </body>
+</html>
